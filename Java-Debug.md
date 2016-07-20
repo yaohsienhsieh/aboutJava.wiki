@@ -1,1 +1,1 @@
-Java run application無法反應時，要記得檢查進入點，public static void main(String[] args) 沒有static讀不到
+1. Java run application無法反應時，要記得檢查進入點，public static void main(String[] args) 沒有static讀不到
