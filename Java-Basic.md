@@ -1,4 +1,4 @@
-Java Basic
+# Java Basic
 
 * 設定PATH   
   `export PATH=/Library/Java/JavaVirtualMachines/jdk1.8.0_05.jdk/Contents/Home/bin:$PATH`
@@ -11,3 +11,5 @@ Java Basic
   範例：
  ` touch ~/.bash_profile; open ~/.bash_profile`
   直接touch檔案之後，再打開，設定完之後如果沒有要重開機直接source ~/.bash_profile
+
+* [利用eclipse將jar-lib引入(import)和輸出](http://burorly.pixnet.net/blog/post/10185824-利用eclipse將jar-lib引入(import)和輸出)
